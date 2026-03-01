@@ -1,0 +1,24 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       [dbo].[RoomData]
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Recreate table
+       [dbo].[RoomData] (Table)
+     Alter
+       [dbo].[DeleteRoom] (Procedure)
+       [dbo].[UpdateRoom] (Procedure)
+
+** Supporting actions
+     Refresh
+       [dbo].[CreateRoom] (Procedure)
+       [dbo].[GetRoomByNumber] (Procedure)
+
+If this deployment is executed, changes to [dbo].[RoomData] might introduce run-time errors in [dbo].[GetRoom].
+

@@ -1,0 +1,15 @@
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\bin\Debug\net9.0\RepositoryMajani.deps.json
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\bin\Debug\net9.0\RepositoryMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\bin\Debug\net9.0\RepositoryMajani.pdb
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\bin\Debug\net9.0\DomainMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\bin\Debug\net9.0\DomainMajani.pdb
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\RepositoryMajani.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\RepositoryMajani.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\RepositoryMajani.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\RepositoryMajani.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\RepositoryMajani.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\Reposito.51ED37C7.Up2Date
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\RepositoryMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\refint\RepositoryMajani.dll
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\RepositoryMajani.pdb
+C:\Users\Administrator\Desktop\New folder (3)\MajaniIPT102-2\Repository\obj\Debug\net9.0\ref\RepositoryMajani.dll
